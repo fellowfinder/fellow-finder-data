@@ -548,7 +548,7 @@
  "es|avd. del calvario, s/nº, marbella": {
   "mis": true,
   "adres": "Avd. del Calvario, s/nº, Marbella",
-  "ts": 1790761261878
+  "ts": 1795953178038
  },
  "es|avd. juan sebastián el cano, 2, málaga": {
   "mis": true,
@@ -7806,6 +7806,11 @@
   "adres": "Via degli Aceri, 1, c/o Albergo Popolare, Firenze",
   "ts": 1785246542450
  },
+ "it|via degli aceri, 1, c/o ex \"baracche verdi\", firenze": {
+  "mis": true,
+  "adres": "Via degli Aceri, 1, c/o ex \"Baracche Verdi\", Firenze",
+  "ts": 1795953178038
+ },
  "it|via degli aceri, 1, firenze": {
   "lat": 43.7768232,
   "lng": 11.2174253,
@@ -7908,6 +7913,11 @@
   "mis": true,
   "adres": "Via Della Chiesa, 36, c/o Oratorio S.Giacomo, La Loggia",
   "ts": 1795695935311
+ },
+ "it|via della chiesa, 66, c/o albergo popolare, firenze": {
+  "mis": true,
+  "adres": "Via della Chiesa, 66, c/o Albergo Popolare, Firenze",
+  "ts": 1795953178038
  },
  "it|via della chiesa, c/o albergo popolare, firenze": {
   "mis": true,
@@ -8779,6 +8789,11 @@
   "mis": true,
   "adres": "Via San Giovanni, 258, c/o Oratorio Parr. S. Giovanni, Montichiari",
   "ts": 1795695935311
+ },
+ "it|via san luca, 5, c/o azienda ospedaliera universitaria padiglione 13, careggi": {
+  "mis": true,
+  "adres": "Via San Luca, 5, c/o Azienda Ospedaliera Universitaria Padiglione 13, Careggi",
+  "ts": 1795953178038
  },
  "it|via san luca, c/o azienda ospedaliera universitaria padiglione 13, careggi": {
   "mis": true,
