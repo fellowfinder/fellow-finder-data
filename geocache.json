@@ -640,6 +640,12 @@
   "adres": "Avda. de Pontejos, 27, Santander",
   "ts": 1785182768819
  },
+ "es|avda. de portugal, 11, verín": {
+  "lat": 41.92614,
+  "lng": -7.442013,
+  "adres": "Avda. de Portugal, 11, Verín",
+  "ts": 1796357510975
+ },
  "es|avda. de torrelavega, 48, oviedo": {
   "lat": 43.3637896,
   "lng": -5.8368376,
@@ -8109,7 +8115,7 @@
  "it|via firenze, 36, c/o la casa degli orti, mirandola": {
   "mis": true,
   "adres": "Via Firenze, 36, c/o La Casa degli Orti, Mirandola",
-  "ts": 1791107124092
+  "ts": 1796357510975
  },
  "it|via forese, 56, c/o distretto sanitario, campo san martino": {
   "mis": true,
