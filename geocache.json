@@ -524,6 +524,12 @@
   "adres": "Av. Nuestro Padre Jesús Cautivo, 43, Fuengirola",
   "ts": 1785218650735
  },
+ "es|av. tres de mayo, 38, santa cruz de tenerife": {
+  "lat": 28.4587977,
+  "lng": -16.2601457,
+  "adres": "Av. Tres de Mayo, 38, Santa Cruz de Tenerife",
+  "ts": 1796471568630
+ },
  "es|av. virgen de las angustias, 3, cuenca": {
   "lat": 40.0627347,
   "lng": -2.1377577,
@@ -3396,6 +3402,12 @@
   "adres": "Hallituskatu 15, Rovaniemi",
   "ts": 1785218650735
  },
+ "fi|hallituskatu 17 b, rovaniemi": {
+  "lat": 66.4991575,
+  "lng": 25.7171763,
+  "adres": "Hallituskatu 17 B, Rovaniemi",
+  "ts": 1796471568630
+ },
  "fi|halmstadinkatu 7 b, hanko": {
   "lat": 59.8299871,
   "lng": 22.9652626,
@@ -4410,6 +4422,12 @@
   "lng": 3.2809976,
   "adres": "1 Rue Théophile Gautier, Saint-Quentin, France",
   "ts": 1785184761256
+ },
+ "fr|10 quai rousseau mechin, les sables-d'olonne": {
+  "lat": 46.4983677,
+  "lng": -1.7967744,
+  "adres": "10 Quai Rousseau Mechin, Les Sables-d'Olonne",
+  "ts": 1796471568630
  },
  "fr|10 rue anatole de monzie, nantes": {
   "lat": 47.20355,
