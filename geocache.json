@@ -1901,6 +1901,11 @@
   "adres": "C/ Menéndez Pelayo, 16, Molins De Rei",
   "ts": 1785182768819
  },
+ "es|c/ miguel de unamuno, s/nº, santander": {
+  "mis": true,
+  "adres": "C/ Miguel de Unamuno, s/nº, Santander",
+  "ts": 1796739529450
+ },
  "es|c/ miguel pérez,16, mendavia": {
   "lat": 42.4415338,
   "lng": -2.1989376,
@@ -6715,6 +6720,12 @@
   "mis": true,
   "adres": "Le Cros, Quissac, France",
   "ts": 1790411704215
+ },
+ "fr|mairie de taiarapu est, taiarapu-est, polynésie française": {
+  "lat": -17.731668,
+  "lng": -149.3034513,
+  "adres": "Mairie de Taiarapu est, Taiarapu-Est, Polynésie française",
+  "ts": 1796739529450
  },
  "fr|maison des associations, 2 bd robespierre, poissy, france": {
   "lat": 48.9327406,
