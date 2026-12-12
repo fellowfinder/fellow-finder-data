@@ -9,6 +9,12 @@
   "adres": "Weg Seroe Preto 31, San Nicolás",
   "ts": 1795781400632
  },
+ "be|11 rue chapelle marion, 5030 gembloux": {
+  "lat": 50.5633898,
+  "lng": 4.6904976,
+  "adres": "11 rue Chapelle Marion, 5030 Gembloux",
+  "ts": 1797098588412
+ },
  "be|181 chaussée de vleurgat, brussels": {
   "lat": 50.8219674,
   "lng": 4.3664933,
@@ -2626,7 +2632,7 @@
  "es|c/ zurbarán, s/nº, albacete": {
   "mis": true,
   "adres": "C/ Zurbarán, s/nº, Albacete",
-  "ts": 1791887493639
+  "ts": 1797098588412
  },
  "es|calle b, nº 40, lalín": {
   "lat": 43.2412865,
@@ -3585,6 +3591,12 @@
   "adres": "Keinulaudankuja 4, Helsinki",
   "ts": 1785218650735
  },
+ "fi|kellosilta 9, helsinki": {
+  "lat": 60.2008379,
+  "lng": 24.935842,
+  "adres": "Kellosilta 9, Helsinki",
+  "ts": 1797098588412
+ },
  "fi|kesolantie 5, joutseno": {
   "lat": 61.1197451,
   "lng": 28.5078794,
@@ -4312,6 +4324,12 @@
   "adres": "Yliopistonkatu 10, Turku",
   "ts": 1785218650735
  },
+ "fi|ålandsvägen 45, maarianhamina": {
+  "lat": 60.0995703,
+  "lng": 19.9385409,
+  "adres": "Ålandsvägen 45, Maarianhamina",
+  "ts": 1797098588412
+ },
  "fi|öllerinkatu 3, riihimäki": {
   "lat": 60.7363449,
   "lng": 24.7751607,
@@ -4761,6 +4779,11 @@
   "lng": 6.5922217,
   "adres": "14 Rue des Prêtres, Remiremont",
   "ts": 1785184761256
+ },
+ "fr|14 rue du colonel feracci, corte": {
+  "mis": true,
+  "adres": "14 Rue du Colonel Feracci, Corte",
+  "ts": 1797098588412
  },
  "fr|14 rue du parc, bois-d'arcy, france": {
   "lat": 48.798906,
