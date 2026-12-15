@@ -6152,6 +6152,12 @@
   "adres": "6 Rue Albert le Barillier, Anglet, France",
   "ts": 1785182768819
  },
+ "fr|6 rue d'harcourt, rouen": {
+  "lat": 49.4402691,
+  "lng": 1.0847912,
+  "adres": "6 Rue d'Harcourt, Rouen",
+  "ts": 1797375596173
+ },
  "fr|6 rue du 21 novembre, réding": {
   "lat": 48.7445044,
   "lng": 7.0976869,
@@ -8077,6 +8083,12 @@
   "mis": true,
   "adres": "Via Donaudi, c/o Oratorio Don Bosco, Saluzzo",
   "ts": 1795695935311
+ },
+ "it|via dorando pietri, 2, pavullo nel frignano": {
+  "lat": 44.333551,
+  "lng": 10.8313138,
+  "adres": "Via Dorando Pietri, 2, Pavullo Nel Frignano",
+  "ts": 1797375596173
  },
  "it|via dottor isonni, 7, c/o oratorio parrocchiale, pisogne": {
   "mis": true,
