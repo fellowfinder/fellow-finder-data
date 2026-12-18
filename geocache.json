@@ -3454,6 +3454,12 @@
   "adres": "Hietakummuntie 19b, Helsinki",
   "ts": 1785218650735
  },
+ "fi|hietalahdenkatu 2-4, h-talo, vaasa": {
+  "lat": 63.0851532,
+  "lng": 21.6157414,
+  "adres": "Hietalahdenkatu 2-4, H-talo, Vaasa",
+  "ts": 1797586346308
+ },
  "fi|hirvikankaantie 226, kankaanpää": {
   "lat": 61.8395518,
   "lng": 22.3157752,
@@ -4080,6 +4086,12 @@
   "lng": 25.0534319,
   "adres": "Reposalmentie 13 e, Helsinki",
   "ts": 1785218650735
+ },
+ "fi|riihitie 10, tampere": {
+  "lat": 61.4837807,
+  "lng": 23.7973833,
+  "adres": "Riihitie 10, Tampere",
+  "ts": 1797586346308
  },
  "fi|riipuksenkatu 13, tampere": {
   "lat": 61.4716486,
@@ -7900,7 +7912,7 @@
  "it|via degli olivetani, 3, c/o comunità s.egidio, milano": {
   "mis": true,
   "adres": "Via degli Olivetani, 3, c/o Comunità S.Egidio, Milano",
-  "ts": 1792399754305
+  "ts": 1797586346308
  },
  "it|via degli olivi, montepulciano": {
   "lat": 43.0710933,
