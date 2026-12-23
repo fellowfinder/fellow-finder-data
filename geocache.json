@@ -550,7 +550,7 @@
  "es|avd. de alvar núñez, 2, sevilla": {
   "mis": true,
   "adres": "Avd. de Alvar Núñez, 2, Sevilla",
-  "ts": 1792829226449
+  "ts": 1798019704062
  },
  "es|avd. de la aviación española, 12, san javier": {
   "mis": true,
@@ -2768,7 +2768,7 @@
  "es|entrada per c/sant roc , 2, vilassar de mar": {
   "mis": true,
   "adres": "Entrada per C/Sant Roc , 2, Vilassar de Mar",
-  "ts": 1792829226449
+  "ts": 1798019704062
  },
  "es|erdiko kalea, s/n, markina-xemein": {
   "lat": 43.2676887,
@@ -7274,6 +7274,11 @@
   "mis": true,
   "adres": "Piazza D'Angennes,4, c/o Palazzo Murazzano Berzetti, Vercelli",
   "ts": 1795695935311
+ },
+ "it|piazza d'armi, c/o convento sant’antonio da padova, favara": {
+  "mis": true,
+  "adres": "Piazza d'Armi, c/o Convento Sant’Antonio da Padova, Favara",
+  "ts": 1798019704062
  },
  "it|piazza dei cappuccini n. 6 lecco, c/o oratorio dei cappuccini, lecco": {
   "mis": true,
